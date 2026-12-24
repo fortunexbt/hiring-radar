@@ -5,31 +5,41 @@ name: Read the boards
 on:
   schedule:
     - cron: '23 * * * *'
+    - cron: '47 5 * * 1'
   push:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  actions: write
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: pages
 
 jobs:
+  # GitHub stops the schedule of a public repository nobody has touched for 60 days. Once a week this turns it on again.
+  stay-on:
+    if: github.event.schedule == '47 5 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/hourly.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
   publish:
+    if: github.event.schedule != '47 5 * * 1'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      # GitHub stops the schedule of a repository nobody has pushed to for 60 days. This restarts that clock.
-      - run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/hourly.yml/enable"
-        env:
-          GH_TOKEN: ${{ github.token }}
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
