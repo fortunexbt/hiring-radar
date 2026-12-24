@@ -23,7 +23,7 @@ Open an issue, or add a line to `data/directory.tsv`: its name, site, kind, what
 
 ## How it stays current
 
-`.github/workflows/hourly.yml` runs every hour on GitHub's free runners:
+`.github/workflows/hourly.yml` runs every hour on GitHub's free runners, and each run books the next:
 
 1. `scripts/read.mjs` reads every board in `data/directory.tsv`. It understands Ashby, Greenhouse, Lever, Workable, Recruitee, SmartRecruiters, Breezy, BambooHR, Rippling, Teamtailor and Personio (`src/engine/providers.ts`).
 2. It compares them with `state.json`, which the last run published with the site. That's how it knows the hour a job appeared. There is no database.

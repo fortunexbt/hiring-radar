@@ -2,6 +2,10 @@ name: Read the boards
 
 # Every hour: read every board, build the site from what is open now and publish it. Runs are free
 # because the repository is public. If too many boards fail, the run stops and the site stays as it was.
+#
+# GitHub starts scheduled runs late or not at all when it is busy, so each run books the next one: the last
+# job waits out the timer of the "next-hour" environment, which takes no runner, and starts the workflow
+# again. The schedule is there to begin again if that chain ever breaks.
 on:
   schedule:
     - cron: '23 * * * *'
@@ -11,9 +15,6 @@ on:
   workflow_dispatch:
 
 permissions: {}
-
-concurrency:
-  group: pages
 
 jobs:
   # GitHub stops the schedule of a public repository nobody has touched for 60 days. Once a week this turns it on again.
@@ -28,8 +29,27 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
+  next:
+    needs: publish
+    if: always() && github.event.schedule != '47 5 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: next-hour
+    # Only the newest booking counts, however many runs there were this hour.
+    concurrency:
+      group: next-hour
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run hourly.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+
   publish:
     if: github.event.schedule != '47 5 * * 1'
+    concurrency:
+      group: pages
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
