@@ -1,0 +1,27 @@
+{
+  "name": "hiring-radar",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prerender.ts",
+    "lint": "biome lint --error-on-warnings .",
+    "types": "tsc -p tsconfig.json",
+    "test": "node --test tests/*.test.ts",
+    "read": "node scripts/read.mjs https://fortunexbt.github.io/hiring-radar/state.json",
+    "collect": "node scripts/collect.mjs",
+    "model": "node scripts/build-model.mjs",
+    "seal": "node scripts/seal.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.16.5",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT"
+}

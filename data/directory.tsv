@@ -1,0 +1,191 @@
+key	name	site	sector	what	board	listed	why
+0x	0x	0x.org	Trading	Swap APIs	ashby/0x	yes	0x.org links to this board.
+1inch	1inch	1inch.io	Trading	Swap aggregator	lever/1inch	yes	Its postings name 1inch and describe crypto work.
+21shares	21shares	21shares.com	Trading	Crypto exchange-traded products	greenhouse/21shares	yes	21shares.com links to this board.
+3jane	3Jane	3jane.xyz	Lending and yield	Credit lines without collateral	lever/3jane	yes	3jane.xyz links to this board.
+akash	Akash	akash.network	AI	Decentralised cloud computing	ashby/akash-network	yes	Its postings name Akash and describe crypto work.
+alchemy	Alchemy	alchemy.com	Infrastructure	Blockchain developer platform	ashby/alchemy	yes	alchemy.com links to this board.
+allium	Allium	allium.so	Infrastructure	Blockchain data for institutions	ashby/allium	yes	Its postings describe the same company as its own site.
+anchorage-digital	Anchorage Digital	anchorage.com	Infrastructure	A US crypto bank and custodian	lever/anchorage	yes	Its postings describe the same company as its own site.
+animoca-brands	Animoca Brands	animocabrands.com	Games and consumer	Web3 games and investments	lever/animocabrands	yes	animocabrands.com links to this board.
+ankr	Ankr	ankr.com	Infrastructure	Blockchain nodes and staking	breezy/ankr-pbc	yes	ankr.com links to this board.
+aptos-labs	Aptos Labs	aptoslabs.com	Infrastructure	Team behind Aptos	greenhouse/aptoslabs	yes	aptoslabs.com links to this board.
+arq	ARQ		Payments	Money across borders for people in Latin America	ashby/arq	yes	Its postings describe the same company as its own site.
+augustus	Augustus		Payments	A new bank for clearing dollars	ashby/augustus	yes	Its postings describe the same company as its own site.
+auros	Auros	auros.global	Trading	Crypto market maker	greenhouse/aurosglobal	yes	auros.global links to this board.
+avalanche	Avalanche	avalabs.org	Infrastructure	The team behind the Avalanche blockchain	ashby/ava-labs	yes	Its postings describe the same company as its own site.
+aztec	Aztec	aztec.network	Infrastructure	Private smart contracts on Ethereum	ashby/aztec-labs	yes	Its postings name Aztec and describe crypto work.
+b2c2	B2C2	b2c2.com	Trading	Crypto liquidity provider	greenhouse/b2c2	yes	Its postings name B2C2 and describe crypto work.
+bitgo	BitGo	bitgo.com	Infrastructure	Crypto custody	greenhouse/bitgo	yes	Its postings describe the same company as its own site.
+bitpanda	Bitpanda	bitpanda.com	Trading	European crypto and investing app	greenhouse/bitpanda	yes	Its postings name Bitpanda and describe crypto work.
+bitvavo	Bitvavo	bitvavo.com	Trading	Dutch crypto exchange	ashby/bitvavo	yes	Its postings name Bitvavo and describe crypto work.
+blockchain-com	Blockchain.com	blockchain.com	Trading	Crypto wallet and exchange	greenhouse/blockchain	yes	Its postings name Blockchain.com and describe crypto work.
+blockdaemon	Blockdaemon	blockdaemon.com	Infrastructure	Nodes and staking for institutions	ashby/blockdaemon	yes	blockdaemon.com links to this board.
+blockstream	Blockstream	blockstream.com	Infrastructure	Bitcoin infrastructure	ashby/blockstream	yes	blockstream.com links to this board.
+blockworks	Blockworks	blockworks.co	Infrastructure	Crypto research and data	ashby/blockworks	yes	Its postings describe the same company as its own site.
+bluefin	Bluefin	bluefin.io	Trading	Derivatives and spot exchange on Sui	workable/bluefin	yes	bluefin.io links to this board.
+brale	Brale	brale.xyz	Payments	Stablecoin issuance	ashby/brale	yes	brale.xyz links to this board.
+bvnk	BVNK	bvnk.com	Payments	Stablecoin payments for businesses	greenhouse/bvnk	yes	bvnk.com links to this board.
+bybit	Bybit	bybit.com	Trading	Crypto exchange	greenhouse/bybit	yes	Its postings name Bybit and describe crypto work.
+catena	Catena	catena.com	Payments	Bank accounts and spending controls for AI agents	ashby/catena	yes	catena.com links to this board. Postings describe agent banking.
+celestia-labs	Celestia Labs	celestia.org	Infrastructure	Data availability network	lever/celestia	yes	celestia.org links to this board.
+centrifuge	Centrifuge	centrifuge.io	Tokenised assets	Tokenised funds and credit	lever/centrifuge	yes	Its postings describe the same company as its own site.
+chainalysis	Chainalysis	chainalysis.com	Infrastructure	Blockchain investigations and compliance data	ashby/chainalysis-careers	yes	chainalysis.com links to this board.
+checker	Checker		Payments	Stablecoin liquidity for banks and payment firms	lever/checker	yes	Its postings describe the same company as its own site.
+coinbase	Coinbase	coinbase.com	Trading	Crypto exchange, wallet and the Base network	greenhouse/coinbase	yes	Its postings name Coinbase and describe crypto work.
+coinflow	Coinflow	coinflow.cash	Payments	Stablecoin checkout and payouts	ashby/Coinflow	yes	coinflow.cash links to this board.
+coingecko	CoinGecko	coingecko.com	Infrastructure	Crypto price data	lever/coingecko	yes	Its postings name CoinGecko and describe crypto work.
+coinmarketcap	CoinMarketCap	coinmarketcap.com	Infrastructure	Crypto price data	lever/coinmarketcap	yes	coinmarketcap.com links to this board.
+cointracker	CoinTracker	cointracker.io	Infrastructure	Crypto taxes	ashby/cointracker	yes	Its postings name CoinTracker and describe crypto work.
+conduit	Conduit	conduit.xyz	Infrastructure	Rollup hosting	ashby/Conduit	yes	conduit.xyz links to this board.
+consensys	Consensys	consensys.io	Infrastructure	MetaMask, Infura and Linea	ashby/consensys	yes	Its postings name Consensys and describe crypto work.
+copper	Copper	copper.co	Infrastructure	Institutional custody and settlement	greenhouse/copperco	yes	Its postings name Copper and describe crypto work.
+cross-river	Cross River	crossriver.com	Payments	A US bank that runs lending and payments for fintechs	greenhouse/crossriverbank	yes	Its postings describe the same company as its own site.
+cryptio	Cryptio	cryptio.co	Infrastructure	Accounting for digital assets	ashby/cryptio	yes	Its postings describe the same company as its own site.
+crypto-com	Crypto.com	crypto.com	Trading	Crypto exchange and card	lever/crypto	yes	Its postings name Crypto.com and describe crypto work.
+decibel-foundation	Decibel Foundation	decibel.trade	Trading	Onchain derivatives exchange	greenhouse/decibelfoundation	yes	decibel.trade links to this board.
+defuse	Defuse	near.com	Infrastructure	Team behind NEAR Intents	bamboohr/defuse	yes	near.com links to this board.
+dialectic	Dialectic	dialectic.com	Trading	Crypto investment firm	greenhouse/dialecticch	yes	dialectic.com links to this board.
+digital-asset	Digital Asset	digitalasset.com	Infrastructure	The Canton ledger for regulated institutions	greenhouse/digitalassetcorp	yes	Its postings describe the same company as its own site.
+doublezero	DoubleZero	doublezero.xyz	Infrastructure	Fibre network for blockchains	ashby/DoubleZero	yes	doublezero.xyz links to this board.
+douro-labs	Douro Labs	dourolabs.xyz	Infrastructure	Market data for onchain finance	ashby/dourolabs.xyz	yes	dourolabs.xyz links to this board.
+dtcpay	dtcpay	dtcpay.com	Payments	Licensed fiat and stablecoin payments from Singapore	greenhouse/dtcpay	yes	Greenhouse lists the organisation as dtcpay. Postings describe a payment firm licensed by MAS.
+dune	Dune	dune.com	Infrastructure	Onchain data and dashboards	ashby/dune	yes	Its postings name Dune and describe crypto work.
+eclipse	Eclipse	eclipse.xyz	Infrastructure	Ethereum rollup on the Solana virtual machine	greenhouse/eclipse	yes	eclipse.xyz links to this board.
+eisen	Eisen	witheisen.com	Infrastructure	Account compliance and escheatment for financial institutions	ashby/eisen	yes	witheisen.com links to this board.
+elliptic	Elliptic	elliptic.co	Infrastructure	Blockchain analytics for compliance teams	ashby/elliptic	yes	Its postings describe the same company as its own site.
+ether-fi	ether.fi	ether.fi	Lending and yield	Restaking and a crypto card	ashby/ether.fi	yes	Its postings name ether.fi and describe crypto work.
+ethglobal	ETHGlobal	ethglobal.com	Games and consumer	Ethereum hackathons and events	ashby/ethglobal	yes	ethglobal.com links to this board.
+exa	Exa	exa.ai	AI	A web search engine for AI products	ashby/exa	no	Its postings describe the same company as its own site.
+falconx	FalconX	falconx.io	Trading	Institutional crypto broker	greenhouse/falconx	yes	Its postings name FalconX and describe crypto work.
+fence	Fence		Lending and yield	Software for running asset-backed financing	ashby/fence-finance	yes	Its postings describe the same company as its own site.
+figure	Figure	figure.com	Tokenised assets	Loans and markets on blockchain	greenhouse/figure	yes	Its postings name Figure and describe crypto work.
+fireblocks	Fireblocks	fireblocks.com	Infrastructure	Digital asset custody and transfers for institutions	greenhouse/fireblocks	yes	fireblocks.com links to this board.
+flowdesk	Flowdesk	flowdesk.co	Trading	Crypto market maker	greenhouse/flowdesk	yes	Its postings name Flowdesk and describe crypto work.
+fomo	fomo	fomo.family	Trading	A social trading app	ashby/fomo-labs	yes	Its postings describe the same company as its own site.
+fuel-labs	Fuel Labs	fuel.network	Infrastructure	Ethereum rollup and its own language	lever/fuellabs	yes	fuel.network links to this board.
+fun	Fun	fun.xyz	Payments	Payment rails for moving deposits onto blockchains	lever/funxyz	yes	fun.xyz links to this board.
+galaxy	Galaxy	galaxy.com	Trading	Digital asset financial services	greenhouse/galaxydigitalservices	yes	galaxy.com links to this board.
+gauntlet	Gauntlet	gauntlet.xyz	Lending and yield	Risk models and vaults	lever/gauntlet	yes	gauntlet.xyz links to this board.
+gemini	Gemini	gemini.com	Trading	A US crypto exchange and custodian	greenhouse/gemini	yes	Its postings describe the same company as its own site.
+gensyn	Gensyn	gensyn.ai	AI	Machine learning compute network	greenhouse/gensyn	yes	gensyn.ai links to this board.
+goldsky	Goldsky	goldsky.com	Infrastructure	Realtime blockchain data	ashby/goldsky	yes	goldsky.com links to this board.
+gsr	GSR	gsr.io	Trading	Crypto market making	greenhouse/gsrmarkets	yes	Its postings describe the same company as its own site.
+hashgraph	Hashgraph	hashgraph.com	Infrastructure	Team behind Hedera	ashby/hashgraph	yes	hashgraph.com links to this board.
+helium	Helium	helium.com	Infrastructure	Community wireless network	greenhouse/helium	yes	helium.com links to this board.
+helius	Helius	helius.dev	Infrastructure	Solana developer platform	ashby/helius	yes	Its postings name Helius and describe crypto work.
+hyperlane	Hyperlane	hyperlane.xyz	Infrastructure	Cross-chain messaging	lever/Hyperlane	yes	hyperlane.xyz links to this board.
+immutable	Immutable	immutable.com	Games and consumer	Web3 games platform	rippling/immutable	yes	immutable.com links to this board.
+injective	Injective	injective.com	Infrastructure	Blockchain for finance	ashby/Injective	yes	injective.com links to this board.
+jito-labs	Jito Labs	jito.wtf	Infrastructure	Solana staking and block building	ashby/jito-labs	yes	jito.wtf links to this board.
+judgment-labs	Judgment Labs	judgmentlabs.ai	AI	Evaluation and debugging for AI agents	ashby/judgmentlabs	no	judgmentlabs.ai links to this board. Postings say $32M raised, the amount in the source.
+kalshi	Kalshi	kalshi.com	Prediction and betting	A regulated US exchange for event contracts	ashby/kalshi	yes	Its postings describe the same company as its own site.
+karta	Karta		Payments	A credit card and concierge for wealthy clients outside the US	ashby/karta	yes	Postings describe a venture-backed card for clients outside the US and mention crypto. No link found from a company site, so this is the weakest match here.
+katana	Katana	katana.network	Infrastructure	Network for onchain finance	ashby/katana-network	yes	katana.network links to this board.
+keyrock	Keyrock	keyrock.com	Trading	Crypto market making	ashby/keyrock	yes	Its postings describe the same company as its own site.
+kiln	Kiln	kiln.fi	Lending and yield	Staking and yield infrastructure	ashby/kiln.fi	yes	kiln.fi links to this board.
+kled-ai	Kled AI	kled.ai	AI	A paid human data network for training AI	ashby/kled-ai	no	kled.ai links to this board. Postings name an investor group from the same rounds.
+kraken	Kraken	kraken.com	Trading	Crypto exchange	ashby/kraken.com	yes	kraken.com links to this board.
+latitude	Latitude		Payments	Cross-border payments for businesses	ashby/latitude-global	yes	Its postings describe the same company as its own site.
+layerzero	LayerZero	layerzero.network	Infrastructure	Messaging between blockchains	ashby/layerzerolabs	yes	Its postings describe the same company as its own site.
+ledger	Ledger	ledger.com	Infrastructure	Hardware wallets	ashby/ledger	yes	Its postings describe the same company as its own site.
+lemfi	LemFi	lemfi.com	Payments	Remittances for immigrants	ashby/lemfi	no	Its postings describe the same company as its own site.
+li-fi	LI.FI	li.fi	Infrastructure	Swaps and bridges for apps	ashby/li.fi	yes	li.fi links to this board.
+lido	Lido	lido.fi	Lending and yield	Liquid staking	ashby/lido.fi	yes	Its postings name Lido and describe crypto work.
+lightning-labs	Lightning Labs	lightning.engineering	Infrastructure	Lightning Network software	ashby/lightning	yes	Its postings name Lightning Labs and describe crypto work.
+lightspark	Lightspark	lightspark.com	Payments	Payments over the Lightning Network	ashby/lightspark	yes	lightspark.com links to this board.
+liquid	Liquid	liquid.trade	Trading	One non-custodial app for crypto, stocks, commodities and FX	ashby/liquid	yes	liquid.trade links to this board. Postings describe a trading platform.
+luno	Luno	luno.com	Trading	Crypto exchange	greenhouse/luno	yes	Its postings name Luno and describe crypto work.
+luxor	Luxor	luxor.tech	Infrastructure	Bitcoin mining software	ashby/luxor	yes	luxor.tech links to this board.
+m0	M0	m0.org	Payments	Infrastructure for issuing stablecoins	greenhouse/m0dbathenextthingltd	yes	m0.org links to this board.
+magic-eden	Magic Eden	magiceden.io	Games and consumer	NFT and token marketplace	ashby/magiceden	yes	Its postings name Magic Eden and describe crypto work.
+matter-labs	Matter Labs	matter-labs.io	Infrastructure	Team behind ZKsync	ashby/matter-labs	yes	matter-labs.io links to this board.
+mesh	Mesh	meshconnect.com	Payments	A network for paying with crypto	greenhouse/mesh	yes	Its postings describe the same company as its own site.
+monad-foundation	Monad Foundation	monad.xyz	Infrastructure	EVM blockchain	ashby/monad.foundation	yes	Its postings name Monad Foundation and describe crypto work.
+moonpay	MoonPay	moonpay.com	Payments	Buying and selling crypto inside other apps	lever/moonpay	yes	moonpay.com links to this board.
+moonshot	Moonshot	moonshot.money	Trading	App for buying tokens	ashby/moonshot	yes	moonshot.money links to this board.
+morpho	Morpho	morpho.org	Lending and yield	An open lending network	ashby/morpho	yes	Its postings describe the same company as its own site.
+movement	Movement	movementnetwork.xyz	Infrastructure	Network for Move applications	ashby/movement	yes	movementnetwork.xyz links to this board.
+mysten-labs	Mysten Labs	mystenlabs.com	Infrastructure	Team behind Sui	ashby/mystenlabs	yes	mystenlabs.com links to this board.
+n1	N1	n1.xyz	Infrastructure	Blockchain for trading apps	ashby/n1	yes	n1.xyz links to this board.
+nansen	Nansen	nansen.ai	Infrastructure	Onchain analytics	ashby/nansen	yes	nansen.ai links to this board.
+near-foundation	NEAR Foundation	near.org	Infrastructure	Support for the NEAR ecosystem	greenhouse/nearfoundation	yes	near.org links to this board.
+nethermind	Nethermind	nethermind.io	Infrastructure	Ethereum client and research	ashby/nethermind	yes	nethermind.io links to this board.
+notabene	Notabene	notabene.id	Infrastructure	Travel rule compliance	ashby/notabene	yes	notabene.id links to this board.
+novig	Novig	novig.com	Prediction and betting	A sports prediction exchange	ashby/novig	no	Its postings describe the same company as its own site.
+offchain-labs	Offchain Labs	offchainlabs.com	Infrastructure	Team behind Arbitrum	lever/offchainlabs	yes	offchainlabs.com links to this board.
+oh	Oh	oh.xyz	AI	Adult AI companions and digital twins of licensed creators	ashby/oh	no	Postings describe the same product as oh.xyz and $10M of venture funding.
+okx	OKX	okx.com	Trading	Crypto exchange and wallet	greenhouse/okx	yes	Its postings name OKX and describe crypto work.
+ondo-finance	Ondo Finance	ondo.finance	Tokenised assets	Tokenised treasuries and stocks	greenhouse/ondofinance	yes	Its postings name Ondo Finance and describe crypto work.
+onyx-odds	Onyx Odds		Prediction and betting	A social app for trading on sports and events	greenhouse/onyxodds	yes	Its postings describe the same company as its own site.
+op-labs	OP Labs	oplabs.co	Infrastructure	Team behind Optimism	ashby/oplabs	yes	oplabs.co links to this board.
+openfx	OpenFX	openfx.com	Payments	Real-time cross-border FX settlement for institutions	greenhouse/openfx	yes	Greenhouse lists the organisation as OpenFX. Postings describe cross-border payments.
+openrouter	OpenRouter	openrouter.ai	AI	One API for many AI models	ashby/openrouter	no	Its postings describe the same company as its own site.
+opensea	OpenSea	opensea.io	Games and consumer	NFT and token marketplace	ashby/opensea	yes	Its postings name OpenSea and describe crypto work.
+openzeppelin	OpenZeppelin	openzeppelin.com	Infrastructure	Smart contract libraries and audits	greenhouse/openzeppelin	yes	Its postings name OpenZeppelin and describe crypto work.
+optimism-foundation	Optimism Foundation	optimism.io	Infrastructure	Steward of the Optimism ecosystem	ashby/opfoundation	yes	optimism.io links to this board.
+orca	Orca	orca.so	Trading	Decentralised exchange on Solana	ashby/orca	yes	orca.so links to this board.
+ornn	Ornn	ornn.com	Trading	Price indices, hedges and a market for GPU compute	ashby/ornn	no	Postings describe the same compute price indices and hedges as ornn.com.
+pantera-capital	Pantera Capital	panteracapital.com	Trading	Crypto investment firm	greenhouse/panteracapitalcareers	yes	panteracapital.com links to this board.
+paxos	Paxos	paxos.com	Payments	Regulated stablecoin and tokenisation platform	ashby/paxos	yes	Its postings name Paxos and describe crypto work.
+paxos-labs	Paxos Labs		Infrastructure	Onchain financial products for large companies	ashby/paxoslabs	yes	Its postings describe the same company as its own site.
+payward	Payward	payward.com	Trading	Parent company of Kraken	ashby/Payward	yes	payward.com links to this board.
+phantom	Phantom	phantom.com	Trading	Crypto wallet and trading app	ashby/phantom	yes	Its postings name Phantom and describe crypto work.
+plasma	Plasma	plasma.to	Payments	Stablecoin blockchain	ashby/plasma	yes	plasma.to links to this board.
+polygon-labs	Polygon Labs	polygon.technology	Infrastructure	Team behind Polygon	ashby/polygon-labs	yes	Its postings name Polygon Labs and describe crypto work.
+polymarket	Polymarket	polymarket.com	Prediction and betting	A prediction market	ashby/polymarket	yes	Its postings describe the same company as its own site.
+project-eleven	Project Eleven	projecteleven.com	Infrastructure	Post-quantum security for digital assets	ashby/projecteleven	yes	Its postings describe the same company as its own site.
+quicknode	QuickNode	quicknode.com	Infrastructure	Blockchain nodes and APIs	ashby/quicknode	yes	quicknode.com links to this board.
+rain	Rain	rain.xyz	Payments	Stablecoin card issuing	ashby/rain	yes	Its postings describe the same company as its own site.
+relay	Relay	relay.link	Payments	Payments and swaps between blockchains	ashby/relayprotocol	yes	Its postings describe the same company as its own site.
+replit	Replit	replit.com	AI	A browser tool that builds software from a prompt	ashby/replit	no	Its postings describe the same company as its own site.
+ripple	Ripple	ripple.com	Payments	Payments and custody on crypto rails	greenhouse/ripple	yes	Its postings name Ripple and describe crypto work.
+risk-labs	Risk Labs	risklabs.foundation	Infrastructure	Foundation behind Across and UMA	ashby/risklabs	yes	risklabs.foundation links to this board.
+river	River	river.com	Trading	Bitcoin brokerage	ashby/river	yes	river.com links to this board.
+roboforce	RoboForce	roboforce.ai	AI	Robots for industrial work	greenhouse/roboforce	no	Its postings describe the same company as its own site.
+saga	Saga	saga.xyz	Infrastructure	Dedicated chains for apps	lever/saga-xyz	yes	saga.xyz links to this board.
+securitize	Securitize	securitize.io	Tokenised assets	Tokenised securities	greenhouse/securitize	yes	securitize.io links to this board.
+sei-foundation	Sei Foundation	sei.io	Infrastructure	Support for the Sei network	ashby/seifoundation	yes	sei.io links to this board.
+sei-labs	Sei Labs	sei.io	Infrastructure	Team behind Sei	ashby/sei-labs	yes	sei.io links to this board.
+selini-capital	Selini Capital	selinicapital.com	Trading	Crypto trading firm	greenhouse/selinicapital	yes	selinicapital.com links to this board.
+sky-mavis	Sky Mavis	skymavis.com	Games and consumer	Studio behind Axie Infinity	ashby/skymavis	yes	skymavis.com links to this board.
+slash	Slash	slash.com	Payments	Business banking by industry	ashby/slash-financial	yes	Its postings describe the same company as its own site.
+socket	Socket	socket.tech	Infrastructure	Cross-chain protocol	greenhouse/socket	yes	Its postings name Socket and describe crypto work.
+solana-foundation	Solana Foundation	solana.org	Infrastructure	Foundation for Solana	ashby/solanalabs	yes	Its postings name Solana Foundation and describe crypto work.
+spektr	Spektr	spektr.com	Infrastructure	KYC, KYB and anti-money-laundering automation	greenhouse/spektr	no	spektr.com links to this board. Postings say $20M Series A, the amount in the source.
+sphere	Sphere	spherepay.co	Payments	Stablecoin payments	lever/sphere-laboratories	yes	spherepay.co links to this board.
+spiko	Spiko	spiko.io	Tokenised assets	Tokenised money market funds	teamtailor/spiko	yes	spiko.io links to this board.
+squads	Squads	squads.xyz	Payments	Business accounts and multisig wallets on Solana	ashby/squads	yes	Its postings describe the same company as its own site.
+staking-rewards	Staking Rewards	stakingrewards.com	Lending and yield	Staking data and services	breezy/staking-rewards	yes	stakingrewards.com links to this board.
+startale	Startale Labs	startale.com	Infrastructure	Yen stablecoin, chain and payments infrastructure in Japan	greenhouse/startale	yes	Postings name SBI and Sony, the investors in the source.
+steakhouse-financial	Steakhouse Financial	steakhouse.financial	Lending and yield	Vault curation	ashby/steakhouse	yes	steakhouse.financial links to this board.
+stellar	Stellar	stellar.org	Payments	Network for payments and tokenised assets	ashby/stellar	yes	stellar.org links to this board.
+strike	Strike	strike.me	Payments	Bitcoin and payments app	greenhouse/strike	yes	strike.me links to this board.
+succinct	Succinct	succinct.xyz	Infrastructure	Zero-knowledge proofs	ashby/succinct	yes	succinct.xyz links to this board.
+sui-foundation	Sui Foundation	sui.io	Infrastructure	Support for the Sui network	ashby/Sui%20Foundation	yes	sui.io links to this board.
+superstate	Superstate	superstate.com	Tokenised assets	Tokenised funds and shares	lever/superstate	yes	Its postings describe the same company as its own site.
+swissborg	SwissBorg	swissborg.com	Trading	Crypto investing app	lever/swissborg	yes	swissborg.com links to this board.
+symbiotic	Symbiotic	symbiotic.fi	Lending and yield	Shared security and collateral markets	ashby/symbiotic	yes	symbiotic.fi links to this board.
+talos	Talos	talos.com	Trading	Institutional trading and portfolio systems for digital assets	ashby/talos-trading	yes	The talos.com open roles page loads its list from Ashby, and these postings describe the same trading platform.
+taxbit	TaxBit	taxbit.com	Infrastructure	Crypto taxes for institutions	greenhouse/taxbit	yes	Its postings name TaxBit and describe crypto work.
+tazapay	Tazapay	tazapay.com	Payments	Cross-border collections and payouts	greenhouse/tazapay	no	Its postings describe the same company as its own site.
+tempo	Tempo	tempo.xyz	Payments	Payments blockchain	ashby/tempo-xyz	yes	tempo.xyz links to this board.
+tezos	Tezos	trili.tech	Infrastructure	Tezos research and development	ashby/trilitech	yes	trili.tech links to this board.
+tools-for-humanity	Tools for Humanity	toolsforhumanity.com	Games and consumer	Company behind World	ashby/Tools%20for%20Humanity	yes	toolsforhumanity.com links to this board.
+trezor	Trezor	trezor.io	Infrastructure	Hardware wallets	ashby/trezor	yes	trezor.io links to this board.
+trm-labs	TRM Labs	trmlabs.com	Infrastructure	Blockchain intelligence for investigators	ashby/trm-labs	yes	Its postings describe the same company as its own site.
+trust-wallet	Trust Wallet	trustwallet.com	Trading	Crypto wallet	ashby/trust-wallet	yes	trustwallet.com links to this board.
+turnkey	Turnkey	turnkey.com	Infrastructure	Key management for crypto apps	ashby/turnkey	yes	Its postings describe the same company as its own site.
+twenty-one	Twenty One		Lending and yield	A listed bitcoin treasury company	greenhouse/twentyonecapital	yes	Its postings describe the same company as its own site.
+uniswap	Uniswap	uniswap.org	Trading	A decentralised exchange	ashby/uniswap	yes	Its postings describe the same company as its own site.
+upvest	Upvest	upvest.co	Trading	An investment API for banks and fintechs	ashby/upvest	no	Its postings describe the same company as its own site.
+vinyl-equity	Vinyl Equity	vinylequity.com	Tokenised assets	A digital transfer agent for public and private companies	ashby/vinylequity	yes	vinylequity.com links to this board.
+walrus-foundation	Walrus Foundation	walrus.xyz	Infrastructure	Decentralised storage	ashby/walrus	yes	walrus.xyz links to this board.
+whop	Whop	whop.com	Games and consumer	A marketplace for online businesses	ashby/whop	yes	Its postings describe the same company as its own site.
+windranger	Windranger	mantle.xyz	Infrastructure	Studio building Mantle and other web3 projects	ashby/windranger	yes	mantle.xyz links to this board.
+wintermute	Wintermute	wintermute.com	Trading	Crypto market maker	lever/wintermute-trading	yes	Its postings name Wintermute and describe crypto work.
+woo	WOO	woo.org	Trading	Crypto exchange and liquidity network	greenhouse/woo	yes	woo.org links to this board.
+wormhole-labs	Wormhole Labs	wormholelabs.xyz	Infrastructure	Apps on Wormhole	ashby/wormholelabs	yes	wormholelabs.xyz links to this board.
+zerion	Zerion	zerion.io	Trading	Crypto wallet	lever/zerion	yes	zerion.io links to this board.
+zetachain	ZetaChain	zetachain.com	Infrastructure	Network that connects blockchains	greenhouse/zetachain	yes	zetachain.com links to this board.
+zodl	Zodl	zodl.com	Payments	A private Zcash mobile wallet	ashby/zodl	yes	zodl.com links to this board. Postings carry the full name Zcash Open Development Lab.

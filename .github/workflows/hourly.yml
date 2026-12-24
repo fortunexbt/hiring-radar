@@ -1,0 +1,50 @@
+name: Read the boards
+
+# Every hour: read every board, build the site from what is open now and publish it. Runs are free
+# because the repository is public. If too many boards fail, the run stops and the site stays as it was.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      # GitHub stops the schedule of a repository nobody has pushed to for 60 days. This restarts that clock.
+      - run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/hourly.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node scripts/read.mjs https://fortunexbt.github.io/hiring-radar/state.json
+      - run: npm run lint
+        if: github.event_name == 'push'
+      - run: npm run types
+        if: github.event_name == 'push'
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

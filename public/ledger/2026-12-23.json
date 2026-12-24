@@ -1,0 +1,5711 @@
+{
+ "id": "2026-12-23",
+ "sealed": "2026-12-23T22:22:53.490Z",
+ "opens": "2026-12-24",
+ "closes": "2027-01-22",
+ "rule": "A forecast comes true if any check sees an opening on the named board whose first-published date falls from \"opens\" to \"closes\" inclusive. With a family, the title must sort into that family under the sorter whose hash is below. A null family means any opening. If a board cannot be read for the whole window, its forecasts are void. Each forecast is scored by squared error (p - outcome)^2 against \"base\", the share of boards where the same question came true in the 30 days before sealing.",
+ "sorter_sha256": "74ad2495ced4d6650200fc4a308eba0b634b096af8a75d85bf0b136baf168c90",
+ "boards_sha256": "d02abe7a1ea4683ff90dc0bb55da76fa13d580361237150801a4664e28cdafbb",
+ "model": {
+  "any": {
+   "inputs": [
+    "ln(1 + openings published in the last 30 days)",
+    "ln(1 + openings up)"
+   ],
+   "intercept": 0.8134,
+   "weights": [
+    0.6751,
+    0.3006
+   ],
+   "mean": [
+    1.0541,
+    2.0486
+   ],
+   "sd": [
+    0.9768,
+    0.9983
+   ],
+   "se": [
+    0.3486,
+    0.3323
+   ]
+  },
+  "family": {
+   "inputs": [
+    "ln(1 + family openings published in the last 30 days)",
+    "ln(1 + family openings up)",
+    "ln(1 + all openings published in the last 30 days)",
+    "log-odds of the family across all boards"
+   ],
+   "intercept": -1.6763,
+   "weights": [
+    -0.0368,
+    0.3396,
+    0.5918,
+    0.293
+   ],
+   "mean": [
+    0.1617,
+    0.4056,
+    1.0541,
+    -1.6297
+   ],
+   "sd": [
+    0.3873,
+    0.6173,
+    0.9768,
+    0.5159
+   ],
+   "se": [
+    0.109,
+    0.1173,
+    0.1087,
+    0.1005
+   ]
+  }
+ },
+ "forecasts": [
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": null,
+   "p": 0.7152,
+   "base": 0.6587
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": null,
+   "p": 0.5403,
+   "base": 0.6587
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": null,
+   "p": 0.9388,
+   "base": 0.6587
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": null,
+   "p": 0.748,
+   "base": 0.6587
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": null,
+   "p": 0.7592,
+   "base": 0.6587
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": null,
+   "p": 0.8537,
+   "base": 0.6587
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": null,
+   "p": 0.4499,
+   "base": 0.6587
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": null,
+   "p": 0.6708,
+   "base": 0.6587
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": null,
+   "p": 0.3701,
+   "base": 0.6587
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": null,
+   "p": 0.4499,
+   "base": 0.6587
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": null,
+   "p": 0.9153,
+   "base": 0.6587
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": null,
+   "p": 0.3701,
+   "base": 0.6587
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": null,
+   "p": 0.6774,
+   "base": 0.6587
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": null,
+   "p": 0.94,
+   "base": 0.6587
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": null,
+   "p": 0.5019,
+   "base": 0.6587
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": null,
+   "p": 0.8352,
+   "base": 0.6587
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": null,
+   "p": 0.9318,
+   "base": 0.6587
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": null,
+   "p": 0.4882,
+   "base": 0.6587
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": null,
+   "p": 0.6395,
+   "base": 0.6587
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": null,
+   "p": 0.5878,
+   "base": 0.6587
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": null,
+   "p": 0.6193,
+   "base": 0.6587
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": null,
+   "p": 0.6477,
+   "base": 0.6587
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": null,
+   "p": 0.6558,
+   "base": 0.6587
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": null,
+   "p": 0.8989,
+   "base": 0.6587
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": null,
+   "p": 0.8222,
+   "base": 0.6587
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": null,
+   "p": 0.862,
+   "base": 0.6587
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": null,
+   "p": 0.4882,
+   "base": 0.6587
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": null,
+   "p": 0.6063,
+   "base": 0.6587
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": null,
+   "p": 0.4499,
+   "base": 0.6587
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": null,
+   "p": 0.6774,
+   "base": 0.6587
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": null,
+   "p": 0.8709,
+   "base": 0.6587
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": null,
+   "p": 0.5902,
+   "base": 0.6587
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": null,
+   "p": 0.9041,
+   "base": 0.6587
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": null,
+   "p": 0.7592,
+   "base": 0.6587
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": null,
+   "p": 0.6672,
+   "base": 0.6587
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": null,
+   "p": 0.5019,
+   "base": 0.6587
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": null,
+   "p": 0.6302,
+   "base": 0.6587
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": null,
+   "p": 0.8353,
+   "base": 0.6587
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": null,
+   "p": 0.8626,
+   "base": 0.6587
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": null,
+   "p": 0.5403,
+   "base": 0.6587
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": null,
+   "p": 0.5235,
+   "base": 0.6587
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": null,
+   "p": 0.8733,
+   "base": 0.6587
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": null,
+   "p": 0.4714,
+   "base": 0.6587
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": null,
+   "p": 0.8001,
+   "base": 0.6587
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": null,
+   "p": 0.3701,
+   "base": 0.6587
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": null,
+   "p": 0.8903,
+   "base": 0.6587
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": null,
+   "p": 0.5838,
+   "base": 0.6587
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": null,
+   "p": 0.8386,
+   "base": 0.6587
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": null,
+   "p": 0.7946,
+   "base": 0.6587
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": null,
+   "p": 0.5902,
+   "base": 0.6587
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": null,
+   "p": 0.8126,
+   "base": 0.6587
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": null,
+   "p": 0.4714,
+   "base": 0.6587
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": null,
+   "p": 0.8608,
+   "base": 0.6587
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": null,
+   "p": 0.5389,
+   "base": 0.6587
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": null,
+   "p": 0.9652,
+   "base": 0.6587
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": null,
+   "p": 0.5653,
+   "base": 0.6587
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": null,
+   "p": 0.4882,
+   "base": 0.6587
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": null,
+   "p": 0.4714,
+   "base": 0.6587
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": null,
+   "p": 0.9076,
+   "base": 0.6587
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": null,
+   "p": 0.8185,
+   "base": 0.6587
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": null,
+   "p": 0.9422,
+   "base": 0.6587
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": null,
+   "p": 0.4499,
+   "base": 0.6587
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Engineering",
+   "p": 0.2678,
+   "base": 0.3095
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Security",
+   "p": 0.2242,
+   "base": 0.1667
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Data and AI",
+   "p": 0.1445,
+   "base": 0.1032
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Product",
+   "p": 0.1656,
+   "base": 0.2302
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Design",
+   "p": 0.0941,
+   "base": 0.0873
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Marketing",
+   "p": 0.1795,
+   "base": 0.2619
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Sales and partnerships",
+   "p": 0.3317,
+   "base": 0.2619
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Compliance and legal",
+   "p": 0.1726,
+   "base": 0.246
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Operations and support",
+   "p": 0.2223,
+   "base": 0.246
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Finance",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "Trading and risk",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "allium",
+   "board": "ashby/allium",
+   "family": "People",
+   "p": 0.1034,
+   "base": 0.1032
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Security",
+   "p": 0.1062,
+   "base": 0.1667
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Sales and partnerships",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Compliance and legal",
+   "p": 0.164,
+   "base": 0.246
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "Trading and risk",
+   "p": 0.1553,
+   "base": 0.1508
+  },
+  {
+   "key": "anchorage-digital",
+   "board": "lever/anchorage",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Engineering",
+   "p": 0.7591,
+   "base": 0.3095
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Security",
+   "p": 0.5441,
+   "base": 0.1667
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Data and AI",
+   "p": 0.2784,
+   "base": 0.1032
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Product",
+   "p": 0.4928,
+   "base": 0.2302
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Design",
+   "p": 0.3371,
+   "base": 0.0873
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Marketing",
+   "p": 0.5562,
+   "base": 0.2619
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Sales and partnerships",
+   "p": 0.4224,
+   "base": 0.2619
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Compliance and legal",
+   "p": 0.6526,
+   "base": 0.246
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Operations and support",
+   "p": 0.6574,
+   "base": 0.246
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Finance",
+   "p": 0.3305,
+   "base": 0.1508
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "Trading and risk",
+   "p": 0.4036,
+   "base": 0.1508
+  },
+  {
+   "key": "arq",
+   "board": "ashby/arq",
+   "family": "People",
+   "p": 0.4138,
+   "base": 0.1032
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Engineering",
+   "p": 0.3738,
+   "base": 0.3095
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Security",
+   "p": 0.2159,
+   "base": 0.1667
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Data and AI",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Product",
+   "p": 0.1911,
+   "base": 0.2302
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Design",
+   "p": 0.11,
+   "base": 0.0873
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Marketing",
+   "p": 0.263,
+   "base": 0.2619
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Sales and partnerships",
+   "p": 0.2066,
+   "base": 0.2619
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Compliance and legal",
+   "p": 0.1989,
+   "base": 0.246
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Operations and support",
+   "p": 0.2666,
+   "base": 0.246
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Finance",
+   "p": 0.1941,
+   "base": 0.1508
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "Trading and risk",
+   "p": 0.2046,
+   "base": 0.1508
+  },
+  {
+   "key": "augustus",
+   "board": "ashby/augustus",
+   "family": "People",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Engineering",
+   "p": 0.4273,
+   "base": 0.3095
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Security",
+   "p": 0.1582,
+   "base": 0.1667
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Data and AI",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Product",
+   "p": 0.2446,
+   "base": 0.2302
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Design",
+   "p": 0.11,
+   "base": 0.0873
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Marketing",
+   "p": 0.263,
+   "base": 0.2619
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Sales and partnerships",
+   "p": 0.2066,
+   "base": 0.2619
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Compliance and legal",
+   "p": 0.2666,
+   "base": 0.246
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Operations and support",
+   "p": 0.1989,
+   "base": 0.246
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Finance",
+   "p": 0.2046,
+   "base": 0.1508
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "Trading and risk",
+   "p": 0.2046,
+   "base": 0.1508
+  },
+  {
+   "key": "avalanche",
+   "board": "ashby/ava-labs",
+   "family": "People",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Engineering",
+   "p": 0.5274,
+   "base": 0.3095
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Security",
+   "p": 0.1771,
+   "base": 0.1667
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Data and AI",
+   "p": 0.2759,
+   "base": 0.1032
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Product",
+   "p": 0.441,
+   "base": 0.2302
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Design",
+   "p": 0.2328,
+   "base": 0.0873
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Marketing",
+   "p": 0.4194,
+   "base": 0.2619
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Sales and partnerships",
+   "p": 0.5271,
+   "base": 0.2619
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Compliance and legal",
+   "p": 0.3633,
+   "base": 0.246
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Operations and support",
+   "p": 0.4323,
+   "base": 0.246
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Finance",
+   "p": 0.3013,
+   "base": 0.1508
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "Trading and risk",
+   "p": 0.1675,
+   "base": 0.1508
+  },
+  {
+   "key": "bitgo",
+   "board": "greenhouse/bitgo",
+   "family": "People",
+   "p": 0.2234,
+   "base": 0.1032
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Sales and partnerships",
+   "p": 0.1706,
+   "base": 0.2619
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "blockworks",
+   "board": "ashby/blockworks",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Engineering",
+   "p": 0.3137,
+   "base": 0.3095
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Security",
+   "p": 0.1364,
+   "base": 0.1667
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Data and AI",
+   "p": 0.1034,
+   "base": 0.1032
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Product",
+   "p": 0.1656,
+   "base": 0.2302
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Design",
+   "p": 0.0941,
+   "base": 0.0873
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Marketing",
+   "p": 0.2307,
+   "base": 0.2619
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Sales and partnerships",
+   "p": 0.1795,
+   "base": 0.2619
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Compliance and legal",
+   "p": 0.1726,
+   "base": 0.246
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Operations and support",
+   "p": 0.2223,
+   "base": 0.246
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Finance",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "Trading and risk",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "catena",
+   "board": "ashby/catena",
+   "family": "People",
+   "p": 0.1034,
+   "base": 0.1032
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "centrifuge",
+   "board": "lever/centrifuge",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Marketing",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "checker",
+   "board": "lever/checker",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Engineering",
+   "p": 0.6943,
+   "base": 0.3095
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Security",
+   "p": 0.3876,
+   "base": 0.1667
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Data and AI",
+   "p": 0.2911,
+   "base": 0.1032
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Product",
+   "p": 0.4526,
+   "base": 0.2302
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Design",
+   "p": 0.2016,
+   "base": 0.0873
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Marketing",
+   "p": 0.4216,
+   "base": 0.2619
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Sales and partnerships",
+   "p": 0.5327,
+   "base": 0.2619
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Compliance and legal",
+   "p": 0.5044,
+   "base": 0.246
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Operations and support",
+   "p": 0.6334,
+   "base": 0.246
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Finance",
+   "p": 0.4348,
+   "base": 0.1508
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "Trading and risk",
+   "p": 0.495,
+   "base": 0.1508
+  },
+  {
+   "key": "cross-river",
+   "board": "greenhouse/crossriverbank",
+   "family": "People",
+   "p": 0.219,
+   "base": 0.1032
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "cryptio",
+   "board": "ashby/cryptio",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Engineering",
+   "p": 0.2952,
+   "base": 0.3095
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Security",
+   "p": 0.1844,
+   "base": 0.1667
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Data and AI",
+   "p": 0.1167,
+   "base": 0.1032
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Product",
+   "p": 0.2212,
+   "base": 0.2302
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Design",
+   "p": 0.1063,
+   "base": 0.0873
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Marketing",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Sales and partnerships",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Operations and support",
+   "p": 0.1928,
+   "base": 0.246
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "digital-asset",
+   "board": "greenhouse/digitalassetcorp",
+   "family": "People",
+   "p": 0.1101,
+   "base": 0.1032
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Engineering",
+   "p": 0.6924,
+   "base": 0.3095
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Security",
+   "p": 0.5987,
+   "base": 0.1667
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Data and AI",
+   "p": 0.2891,
+   "base": 0.1032
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Product",
+   "p": 0.6291,
+   "base": 0.2302
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Design",
+   "p": 0.4076,
+   "base": 0.0873
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Marketing",
+   "p": 0.4353,
+   "base": 0.2619
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Sales and partnerships",
+   "p": 0.5917,
+   "base": 0.2619
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Compliance and legal",
+   "p": 0.6675,
+   "base": 0.246
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Operations and support",
+   "p": 0.6243,
+   "base": 0.246
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Finance",
+   "p": 0.3422,
+   "base": 0.1508
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "Trading and risk",
+   "p": 0.4617,
+   "base": 0.1508
+  },
+  {
+   "key": "dtcpay",
+   "board": "greenhouse/dtcpay",
+   "family": "People",
+   "p": 0.2891,
+   "base": 0.1032
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Engineering",
+   "p": 0.2158,
+   "base": 0.3095
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Sales and partnerships",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Finance",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "eisen",
+   "board": "ashby/eisen",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Engineering",
+   "p": 0.2754,
+   "base": 0.3095
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Security",
+   "p": 0.3055,
+   "base": 0.1667
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Data and AI",
+   "p": 0.1493,
+   "base": 0.1032
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Product",
+   "p": 0.4311,
+   "base": 0.2302
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Design",
+   "p": 0.1365,
+   "base": 0.0873
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Marketing",
+   "p": 0.3786,
+   "base": 0.2619
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Sales and partnerships",
+   "p": 0.4943,
+   "base": 0.2619
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Compliance and legal",
+   "p": 0.3032,
+   "base": 0.246
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Operations and support",
+   "p": 0.3674,
+   "base": 0.246
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Finance",
+   "p": 0.1834,
+   "base": 0.1508
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "Trading and risk",
+   "p": 0.1834,
+   "base": 0.1508
+  },
+  {
+   "key": "elliptic",
+   "board": "ashby/elliptic",
+   "family": "People",
+   "p": 0.1493,
+   "base": 0.1032
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Engineering",
+   "p": 0.77,
+   "base": 0.3095
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Security",
+   "p": 0.3801,
+   "base": 0.1667
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Data and AI",
+   "p": 0.4342,
+   "base": 0.1032
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Product",
+   "p": 0.4645,
+   "base": 0.2302
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Design",
+   "p": 0.3206,
+   "base": 0.0873
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Marketing",
+   "p": 0.6553,
+   "base": 0.2619
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Sales and partnerships",
+   "p": 0.6817,
+   "base": 0.2619
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Compliance and legal",
+   "p": 0.4474,
+   "base": 0.246
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Operations and support",
+   "p": 0.597,
+   "base": 0.246
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Finance",
+   "p": 0.4608,
+   "base": 0.1508
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "Trading and risk",
+   "p": 0.2813,
+   "base": 0.1508
+  },
+  {
+   "key": "exa",
+   "board": "ashby/exa",
+   "family": "People",
+   "p": 0.4097,
+   "base": 0.1032
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Sales and partnerships",
+   "p": 0.1942,
+   "base": 0.2619
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "Trading and risk",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "fence",
+   "board": "ashby/fence-finance",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Engineering",
+   "p": 0.2952,
+   "base": 0.3095
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Security",
+   "p": 0.1532,
+   "base": 0.1667
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Data and AI",
+   "p": 0.1101,
+   "base": 0.1032
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Design",
+   "p": 0.1295,
+   "base": 0.0873
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Sales and partnerships",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "fomo",
+   "board": "ashby/fomo-labs",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Engineering",
+   "p": 0.335,
+   "base": 0.3095
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Security",
+   "p": 0.1062,
+   "base": 0.1667
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Product",
+   "p": 0.1299,
+   "base": 0.2302
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Design",
+   "p": 0.0725,
+   "base": 0.0873
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Sales and partnerships",
+   "p": 0.1706,
+   "base": 0.2619
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Compliance and legal",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "fun",
+   "board": "lever/funxyz",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Engineering",
+   "p": 0.1634,
+   "base": 0.3095
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Security",
+   "p": 0.1844,
+   "base": 0.1667
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Sales and partnerships",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "Trading and risk",
+   "p": 0.1882,
+   "base": 0.1508
+  },
+  {
+   "key": "gemini",
+   "board": "greenhouse/gemini",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Engineering",
+   "p": 0.2224,
+   "base": 0.3095
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Security",
+   "p": 0.1532,
+   "base": 0.1667
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Sales and partnerships",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Operations and support",
+   "p": 0.1828,
+   "base": 0.246
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "Trading and risk",
+   "p": 0.2187,
+   "base": 0.1508
+  },
+  {
+   "key": "gsr",
+   "board": "greenhouse/gsrmarkets",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Engineering",
+   "p": 0.2997,
+   "base": 0.3095
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Security",
+   "p": 0.1364,
+   "base": 0.1667
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Data and AI",
+   "p": 0.1034,
+   "base": 0.1032
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Product",
+   "p": 0.1656,
+   "base": 0.2302
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Design",
+   "p": 0.0941,
+   "base": 0.0873
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Marketing",
+   "p": 0.1795,
+   "base": 0.2619
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Sales and partnerships",
+   "p": 0.2307,
+   "base": 0.2619
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Compliance and legal",
+   "p": 0.1726,
+   "base": 0.246
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Operations and support",
+   "p": 0.1726,
+   "base": 0.246
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Finance",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "Trading and risk",
+   "p": 0.1286,
+   "base": 0.1508
+  },
+  {
+   "key": "judgment-labs",
+   "board": "ashby/judgmentlabs",
+   "family": "People",
+   "p": 0.1034,
+   "base": 0.1032
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Engineering",
+   "p": 0.6596,
+   "base": 0.3095
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Security",
+   "p": 0.3099,
+   "base": 0.1667
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Data and AI",
+   "p": 0.2594,
+   "base": 0.1032
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Product",
+   "p": 0.4524,
+   "base": 0.2302
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Design",
+   "p": 0.2828,
+   "base": 0.0873
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Marketing",
+   "p": 0.5227,
+   "base": 0.2619
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Sales and partnerships",
+   "p": 0.5714,
+   "base": 0.2619
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Compliance and legal",
+   "p": 0.4257,
+   "base": 0.246
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Operations and support",
+   "p": 0.4811,
+   "base": 0.246
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Finance",
+   "p": 0.3441,
+   "base": 0.1508
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "Trading and risk",
+   "p": 0.425,
+   "base": 0.1508
+  },
+  {
+   "key": "kalshi",
+   "board": "ashby/kalshi",
+   "family": "People",
+   "p": 0.1931,
+   "base": 0.1032
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Engineering",
+   "p": 0.3828,
+   "base": 0.3095
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Security",
+   "p": 0.2225,
+   "base": 0.1667
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Data and AI",
+   "p": 0.1729,
+   "base": 0.1032
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Product",
+   "p": 0.3301,
+   "base": 0.2302
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Design",
+   "p": 0.1584,
+   "base": 0.0873
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Marketing",
+   "p": 0.3952,
+   "base": 0.2619
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Sales and partnerships",
+   "p": 0.2838,
+   "base": 0.2619
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Compliance and legal",
+   "p": 0.4152,
+   "base": 0.246
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Operations and support",
+   "p": 0.2742,
+   "base": 0.246
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Finance",
+   "p": 0.211,
+   "base": 0.1508
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "Trading and risk",
+   "p": 0.211,
+   "base": 0.1508
+  },
+  {
+   "key": "karta",
+   "board": "ashby/karta",
+   "family": "People",
+   "p": 0.1729,
+   "base": 0.1032
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Engineering",
+   "p": 0.3412,
+   "base": 0.3095
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Security",
+   "p": 0.2467,
+   "base": 0.1667
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Data and AI",
+   "p": 0.2594,
+   "base": 0.1032
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Product",
+   "p": 0.2916,
+   "base": 0.2302
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Design",
+   "p": 0.1772,
+   "base": 0.0873
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Marketing",
+   "p": 0.3121,
+   "base": 0.2619
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Sales and partnerships",
+   "p": 0.3121,
+   "base": 0.2619
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Compliance and legal",
+   "p": 0.4257,
+   "base": 0.246
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Operations and support",
+   "p": 0.3019,
+   "base": 0.246
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Finance",
+   "p": 0.2344,
+   "base": 0.1508
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "Trading and risk",
+   "p": 0.4686,
+   "base": 0.1508
+  },
+  {
+   "key": "keyrock",
+   "board": "ashby/keyrock",
+   "family": "People",
+   "p": 0.1931,
+   "base": 0.1032
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Engineering",
+   "p": 0.1903,
+   "base": 0.3095
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Data and AI",
+   "p": 0.0979,
+   "base": 0.1032
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "kled-ai",
+   "board": "ashby/kled-ai",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Engineering",
+   "p": 0.2224,
+   "base": 0.3095
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Security",
+   "p": 0.1448,
+   "base": 0.1667
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Product",
+   "p": 0.1852,
+   "base": 0.2302
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Sales and partnerships",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "latitude",
+   "board": "ashby/latitude-global",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Sales and partnerships",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Finance",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "layerzero",
+   "board": "ashby/layerzerolabs",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Engineering",
+   "p": 0.2634,
+   "base": 0.3095
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Security",
+   "p": 0.2487,
+   "base": 0.1667
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Product",
+   "p": 0.1852,
+   "base": 0.2302
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Marketing",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Sales and partnerships",
+   "p": 0.2003,
+   "base": 0.2619
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Compliance and legal",
+   "p": 0.1828,
+   "base": 0.246
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Operations and support",
+   "p": 0.2299,
+   "base": 0.246
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "ledger",
+   "board": "ashby/ledger",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Engineering",
+   "p": 0.5153,
+   "base": 0.3095
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Security",
+   "p": 0.2952,
+   "base": 0.1667
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Data and AI",
+   "p": 0.1729,
+   "base": 0.1032
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Product",
+   "p": 0.3721,
+   "base": 0.2302
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Design",
+   "p": 0.2562,
+   "base": 0.0873
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Marketing",
+   "p": 0.5703,
+   "base": 0.2619
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Sales and partnerships",
+   "p": 0.2838,
+   "base": 0.2619
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Compliance and legal",
+   "p": 0.478,
+   "base": 0.246
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Operations and support",
+   "p": 0.4219,
+   "base": 0.246
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Finance",
+   "p": 0.3286,
+   "base": 0.1508
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "Trading and risk",
+   "p": 0.211,
+   "base": 0.1508
+  },
+  {
+   "key": "lemfi",
+   "board": "ashby/lemfi",
+   "family": "People",
+   "p": 0.1729,
+   "base": 0.1032
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Engineering",
+   "p": 0.2224,
+   "base": 0.3095
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Security",
+   "p": 0.11,
+   "base": 0.1667
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Marketing",
+   "p": 0.2267,
+   "base": 0.2619
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Sales and partnerships",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "liquid",
+   "board": "ashby/liquid",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Engineering",
+   "p": 0.6317,
+   "base": 0.3095
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Security",
+   "p": 0.2774,
+   "base": 0.1667
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Data and AI",
+   "p": 0.219,
+   "base": 0.1032
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Product",
+   "p": 0.5062,
+   "base": 0.2302
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Design",
+   "p": 0.2699,
+   "base": 0.0873
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Marketing",
+   "p": 0.3472,
+   "base": 0.2619
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Sales and partnerships",
+   "p": 0.6096,
+   "base": 0.2619
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Compliance and legal",
+   "p": 0.5044,
+   "base": 0.246
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Operations and support",
+   "p": 0.4261,
+   "base": 0.246
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Finance",
+   "p": 0.3445,
+   "base": 0.1508
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "Trading and risk",
+   "p": 0.3445,
+   "base": 0.1508
+  },
+  {
+   "key": "mesh",
+   "board": "greenhouse/mesh",
+   "family": "People",
+   "p": 0.219,
+   "base": 0.1032
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Engineering",
+   "p": 0.3738,
+   "base": 0.3095
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Security",
+   "p": 0.2159,
+   "base": 0.1667
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Data and AI",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Product",
+   "p": 0.257,
+   "base": 0.2302
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Design",
+   "p": 0.11,
+   "base": 0.0873
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Marketing",
+   "p": 0.276,
+   "base": 0.2619
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Sales and partnerships",
+   "p": 0.263,
+   "base": 0.2619
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Compliance and legal",
+   "p": 0.3124,
+   "base": 0.246
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Operations and support",
+   "p": 0.1989,
+   "base": 0.246
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Finance",
+   "p": 0.1941,
+   "base": 0.1508
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "Trading and risk",
+   "p": 0.1495,
+   "base": 0.1508
+  },
+  {
+   "key": "morpho",
+   "board": "ashby/morpho",
+   "family": "People",
+   "p": 0.1207,
+   "base": 0.1032
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Engineering",
+   "p": 0.2952,
+   "base": 0.3095
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Security",
+   "p": 0.11,
+   "base": 0.1667
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Design",
+   "p": 0.1063,
+   "base": 0.0873
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Marketing",
+   "p": 0.2684,
+   "base": 0.2619
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Sales and partnerships",
+   "p": 0.2384,
+   "base": 0.2619
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Operations and support",
+   "p": 0.1928,
+   "base": 0.246
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "novig",
+   "board": "ashby/novig",
+   "family": "People",
+   "p": 0.1101,
+   "base": 0.1032
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Engineering",
+   "p": 0.1582,
+   "base": 0.3095
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Data and AI",
+   "p": 0.0799,
+   "base": 0.1032
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Design",
+   "p": 0.0725,
+   "base": 0.0873
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Marketing",
+   "p": 0.1706,
+   "base": 0.2619
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "oh",
+   "board": "ashby/oh",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Engineering",
+   "p": 0.2508,
+   "base": 0.3095
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Security",
+   "p": 0.11,
+   "base": 0.1667
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Data and AI",
+   "p": 0.1167,
+   "base": 0.1032
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Sales and partnerships",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Compliance and legal",
+   "p": 0.1928,
+   "base": 0.246
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Operations and support",
+   "p": 0.2299,
+   "base": 0.246
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "onyx-odds",
+   "board": "greenhouse/onyxodds",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Engineering",
+   "p": 0.5166,
+   "base": 0.3095
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Security",
+   "p": 0.1771,
+   "base": 0.1667
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Data and AI",
+   "p": 0.1358,
+   "base": 0.1032
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Product",
+   "p": 0.4154,
+   "base": 0.2302
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Design",
+   "p": 0.124,
+   "base": 0.0873
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Marketing",
+   "p": 0.2296,
+   "base": 0.2619
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Sales and partnerships",
+   "p": 0.4035,
+   "base": 0.2619
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Compliance and legal",
+   "p": 0.4323,
+   "base": 0.246
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Operations and support",
+   "p": 0.3921,
+   "base": 0.246
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Finance",
+   "p": 0.1675,
+   "base": 0.1508
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "Trading and risk",
+   "p": 0.2691,
+   "base": 0.1508
+  },
+  {
+   "key": "openfx",
+   "board": "greenhouse/openfx",
+   "family": "People",
+   "p": 0.2521,
+   "base": 0.1032
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Engineering",
+   "p": 0.6253,
+   "base": 0.3095
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Security",
+   "p": 0.2088,
+   "base": 0.1667
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Data and AI",
+   "p": 0.1616,
+   "base": 0.1032
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Product",
+   "p": 0.3623,
+   "base": 0.2302
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Design",
+   "p": 0.1922,
+   "base": 0.0873
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Marketing",
+   "p": 0.3851,
+   "base": 0.2619
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Sales and partnerships",
+   "p": 0.5244,
+   "base": 0.2619
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Compliance and legal",
+   "p": 0.2584,
+   "base": 0.246
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Operations and support",
+   "p": 0.4276,
+   "base": 0.246
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Finance",
+   "p": 0.1978,
+   "base": 0.1508
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "Trading and risk",
+   "p": 0.1978,
+   "base": 0.1508
+  },
+  {
+   "key": "openrouter",
+   "board": "ashby/openrouter",
+   "family": "People",
+   "p": 0.1616,
+   "base": 0.1032
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Engineering",
+   "p": 0.2373,
+   "base": 0.3095
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Sales and partnerships",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Finance",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "Trading and risk",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "ornn",
+   "board": "ashby/ornn",
+   "family": "People",
+   "p": 0.0799,
+   "base": 0.1032
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Engineering",
+   "p": 0.2158,
+   "base": 0.3095
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Security",
+   "p": 0.1062,
+   "base": 0.1667
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Data and AI",
+   "p": 0.0799,
+   "base": 0.1032
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Design",
+   "p": 0.0725,
+   "base": 0.0873
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Marketing",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "paxos-labs",
+   "board": "ashby/paxoslabs",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Engineering",
+   "p": 0.4157,
+   "base": 0.3095
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Security",
+   "p": 0.2964,
+   "base": 0.1667
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Data and AI",
+   "p": 0.2353,
+   "base": 0.1032
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Product",
+   "p": 0.3612,
+   "base": 0.2302
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Design",
+   "p": 0.2283,
+   "base": 0.0873
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Marketing",
+   "p": 0.4771,
+   "base": 0.2619
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Sales and partnerships",
+   "p": 0.2985,
+   "base": 0.2619
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Compliance and legal",
+   "p": 0.4794,
+   "base": 0.246
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Operations and support",
+   "p": 0.4948,
+   "base": 0.246
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Finance",
+   "p": 0.3213,
+   "base": 0.1508
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "Trading and risk",
+   "p": 0.3298,
+   "base": 0.1508
+  },
+  {
+   "key": "polymarket",
+   "board": "ashby/polymarket",
+   "family": "People",
+   "p": 0.2473,
+   "base": 0.1032
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Engineering",
+   "p": 0.1582,
+   "base": 0.3095
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Security",
+   "p": 0.1062,
+   "base": 0.1667
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Marketing",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "project-eleven",
+   "board": "ashby/projecteleven",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Engineering",
+   "p": 0.4699,
+   "base": 0.3095
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Security",
+   "p": 0.2768,
+   "base": 0.1667
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Data and AI",
+   "p": 0.1983,
+   "base": 0.1032
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Product",
+   "p": 0.2985,
+   "base": 0.2302
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Design",
+   "p": 0.0941,
+   "base": 0.0873
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Marketing",
+   "p": 0.2726,
+   "base": 0.2619
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Sales and partnerships",
+   "p": 0.4071,
+   "base": 0.2619
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Compliance and legal",
+   "p": 0.38,
+   "base": 0.246
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Operations and support",
+   "p": 0.3782,
+   "base": 0.246
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Finance",
+   "p": 0.1777,
+   "base": 0.1508
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "Trading and risk",
+   "p": 0.2404,
+   "base": 0.1508
+  },
+  {
+   "key": "rain",
+   "board": "ashby/rain",
+   "family": "People",
+   "p": 0.1445,
+   "base": 0.1032
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "relay",
+   "board": "ashby/relayprotocol",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Engineering",
+   "p": 0.6654,
+   "base": 0.3095
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Security",
+   "p": 0.4905,
+   "base": 0.1667
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Data and AI",
+   "p": 0.1931,
+   "base": 0.1032
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Product",
+   "p": 0.3607,
+   "base": 0.2302
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Design",
+   "p": 0.2398,
+   "base": 0.0873
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Marketing",
+   "p": 0.4976,
+   "base": 0.2619
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Sales and partnerships",
+   "p": 0.467,
+   "base": 0.2619
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Compliance and legal",
+   "p": 0.3019,
+   "base": 0.246
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Operations and support",
+   "p": 0.4163,
+   "base": 0.246
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Finance",
+   "p": 0.2344,
+   "base": 0.1508
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "Trading and risk",
+   "p": 0.2344,
+   "base": 0.1508
+  },
+  {
+   "key": "replit",
+   "board": "ashby/replit",
+   "family": "People",
+   "p": 0.1931,
+   "base": 0.1032
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Engineering",
+   "p": 0.313,
+   "base": 0.3095
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Data and AI",
+   "p": 0.1474,
+   "base": 0.1032
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Finance",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "roboforce",
+   "board": "greenhouse/roboforce",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Engineering",
+   "p": 0.4897,
+   "base": 0.3095
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Security",
+   "p": 0.2657,
+   "base": 0.1667
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Data and AI",
+   "p": 0.1616,
+   "base": 0.1032
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Product",
+   "p": 0.3268,
+   "base": 0.2302
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Design",
+   "p": 0.2026,
+   "base": 0.0873
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Marketing",
+   "p": 0.2676,
+   "base": 0.2619
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Sales and partnerships",
+   "p": 0.3486,
+   "base": 0.2619
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Compliance and legal",
+   "p": 0.3894,
+   "base": 0.246
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Operations and support",
+   "p": 0.4276,
+   "base": 0.246
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Finance",
+   "p": 0.1978,
+   "base": 0.1508
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "Trading and risk",
+   "p": 0.2527,
+   "base": 0.1508
+  },
+  {
+   "key": "slash",
+   "board": "ashby/slash-financial",
+   "family": "People",
+   "p": 0.1616,
+   "base": 0.1032
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Engineering",
+   "p": 0.4521,
+   "base": 0.3095
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Security",
+   "p": 0.1771,
+   "base": 0.1667
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Data and AI",
+   "p": 0.2234,
+   "base": 0.1032
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Product",
+   "p": 0.2836,
+   "base": 0.2302
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Design",
+   "p": 0.124,
+   "base": 0.0873
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Marketing",
+   "p": 0.2901,
+   "base": 0.2619
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Sales and partnerships",
+   "p": 0.359,
+   "base": 0.2619
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Compliance and legal",
+   "p": 0.2213,
+   "base": 0.246
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Operations and support",
+   "p": 0.2213,
+   "base": 0.246
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Finance",
+   "p": 0.2275,
+   "base": 0.1508
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "Trading and risk",
+   "p": 0.1675,
+   "base": 0.1508
+  },
+  {
+   "key": "spektr",
+   "board": "greenhouse/spektr",
+   "family": "People",
+   "p": 0.1358,
+   "base": 0.1032
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Engineering",
+   "p": 0.1634,
+   "base": 0.3095
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Security",
+   "p": 0.11,
+   "base": 0.1667
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Sales and partnerships",
+   "p": 0.2384,
+   "base": 0.2619
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Compliance and legal",
+   "p": 0.1828,
+   "base": 0.246
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Finance",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "squads",
+   "board": "ashby/squads",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Engineering",
+   "p": 0.5471,
+   "base": 0.3095
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Security",
+   "p": 0.3017,
+   "base": 0.1667
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Data and AI",
+   "p": 0.1358,
+   "base": 0.1032
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Product",
+   "p": 0.2129,
+   "base": 0.2302
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Design",
+   "p": 0.124,
+   "base": 0.0873
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Marketing",
+   "p": 0.3381,
+   "base": 0.2619
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Sales and partnerships",
+   "p": 0.2296,
+   "base": 0.2619
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Compliance and legal",
+   "p": 0.3275,
+   "base": 0.246
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Operations and support",
+   "p": 0.2939,
+   "base": 0.246
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Finance",
+   "p": 0.1675,
+   "base": 0.1508
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "Trading and risk",
+   "p": 0.2162,
+   "base": 0.1508
+  },
+  {
+   "key": "startale",
+   "board": "greenhouse/startale",
+   "family": "People",
+   "p": 0.1358,
+   "base": 0.1032
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Engineering",
+   "p": 0.2158,
+   "base": 0.3095
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "superstate",
+   "board": "lever/superstate",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Engineering",
+   "p": 0.5689,
+   "base": 0.3095
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Security",
+   "p": 0.2225,
+   "base": 0.1667
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Data and AI",
+   "p": 0.1729,
+   "base": 0.1032
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Product",
+   "p": 0.3449,
+   "base": 0.2302
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Design",
+   "p": 0.1584,
+   "base": 0.0873
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Marketing",
+   "p": 0.3952,
+   "base": 0.2619
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Sales and partnerships",
+   "p": 0.4821,
+   "base": 0.2619
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Compliance and legal",
+   "p": 0.2742,
+   "base": 0.246
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Operations and support",
+   "p": 0.393,
+   "base": 0.246
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Finance",
+   "p": 0.3286,
+   "base": 0.1508
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "Trading and risk",
+   "p": 0.2814,
+   "base": 0.1508
+  },
+  {
+   "key": "talos",
+   "board": "ashby/talos-trading",
+   "family": "People",
+   "p": 0.2227,
+   "base": 0.1032
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Engineering",
+   "p": 0.1634,
+   "base": 0.3095
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Security",
+   "p": 0.11,
+   "base": 0.1667
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Data and AI",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Product",
+   "p": 0.1344,
+   "base": 0.2302
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Design",
+   "p": 0.0751,
+   "base": 0.0873
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Marketing",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Sales and partnerships",
+   "p": 0.1461,
+   "base": 0.2619
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Compliance and legal",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Operations and support",
+   "p": 0.1403,
+   "base": 0.246
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Finance",
+   "p": 0.1367,
+   "base": 0.1508
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "Trading and risk",
+   "p": 0.1035,
+   "base": 0.1508
+  },
+  {
+   "key": "tazapay",
+   "board": "greenhouse/tazapay",
+   "family": "People",
+   "p": 0.0828,
+   "base": 0.1032
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Engineering",
+   "p": 0.8281,
+   "base": 0.3095
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Security",
+   "p": 0.691,
+   "base": 0.1667
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Data and AI",
+   "p": 0.6564,
+   "base": 0.1032
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Product",
+   "p": 0.6834,
+   "base": 0.2302
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Design",
+   "p": 0.4571,
+   "base": 0.0873
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Marketing",
+   "p": 0.7214,
+   "base": 0.2619
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Sales and partnerships",
+   "p": 0.7884,
+   "base": 0.2619
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Compliance and legal",
+   "p": 0.7043,
+   "base": 0.246
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Operations and support",
+   "p": 0.7118,
+   "base": 0.246
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Finance",
+   "p": 0.5447,
+   "base": 0.1508
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "Trading and risk",
+   "p": 0.4111,
+   "base": 0.1508
+  },
+  {
+   "key": "trm-labs",
+   "board": "ashby/trm-labs",
+   "family": "People",
+   "p": 0.5437,
+   "base": 0.1032
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Engineering",
+   "p": 0.2158,
+   "base": 0.3095
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Security",
+   "p": 0.1293,
+   "base": 0.1667
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Product",
+   "p": 0.1299,
+   "base": 0.2302
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Sales and partnerships",
+   "p": 0.1942,
+   "base": 0.2619
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Finance",
+   "p": 0.1219,
+   "base": 0.1508
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "turnkey",
+   "board": "ashby/turnkey",
+   "family": "People",
+   "p": 0.0979,
+   "base": 0.1032
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Compliance and legal",
+   "p": 0.164,
+   "base": 0.246
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Operations and support",
+   "p": 0.1357,
+   "base": 0.246
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Finance",
+   "p": 0.1,
+   "base": 0.1508
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "twenty-one",
+   "board": "greenhouse/twentyonecapital",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Engineering",
+   "p": 0.1582,
+   "base": 0.3095
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Security",
+   "p": 0.0751,
+   "base": 0.1667
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Design",
+   "p": 0.0507,
+   "base": 0.0873
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Marketing",
+   "p": 0.1413,
+   "base": 0.2619
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "uniswap",
+   "board": "ashby/uniswap",
+   "family": "People",
+   "p": 0.0799,
+   "base": 0.1032
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Engineering",
+   "p": 0.6343,
+   "base": 0.3095
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Security",
+   "p": 0.2865,
+   "base": 0.1667
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Data and AI",
+   "p": 0.2268,
+   "base": 0.1032
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Product",
+   "p": 0.4249,
+   "base": 0.2302
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Design",
+   "p": 0.2089,
+   "base": 0.0873
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Marketing",
+   "p": 0.4488,
+   "base": 0.2619
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Sales and partnerships",
+   "p": 0.6213,
+   "base": 0.2619
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Compliance and legal",
+   "p": 0.4371,
+   "base": 0.246
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Operations and support",
+   "p": 0.5298,
+   "base": 0.246
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Finance",
+   "p": 0.4437,
+   "base": 0.1508
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "Trading and risk",
+   "p": 0.2729,
+   "base": 0.1508
+  },
+  {
+   "key": "upvest",
+   "board": "ashby/upvest",
+   "family": "People",
+   "p": 0.2268,
+   "base": 0.1032
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Engineering",
+   "p": 0.4463,
+   "base": 0.3095
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Security",
+   "p": 0.2088,
+   "base": 0.1667
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Data and AI",
+   "p": 0.2483,
+   "base": 0.1032
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Product",
+   "p": 0.3623,
+   "base": 0.2302
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Design",
+   "p": 0.1479,
+   "base": 0.0873
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Marketing",
+   "p": 0.2676,
+   "base": 0.2619
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Sales and partnerships",
+   "p": 0.2676,
+   "base": 0.2619
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Compliance and legal",
+   "p": 0.2584,
+   "base": 0.246
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Operations and support",
+   "p": 0.3649,
+   "base": 0.246
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Finance",
+   "p": 0.1978,
+   "base": 0.1508
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "Trading and risk",
+   "p": 0.1978,
+   "base": 0.1508
+  },
+  {
+   "key": "vinyl-equity",
+   "board": "ashby/vinylequity",
+   "family": "People",
+   "p": 0.1616,
+   "base": 0.1032
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Engineering",
+   "p": 0.6626,
+   "base": 0.3095
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Security",
+   "p": 0.4907,
+   "base": 0.1667
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Data and AI",
+   "p": 0.3691,
+   "base": 0.1032
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Product",
+   "p": 0.4234,
+   "base": 0.2302
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Design",
+   "p": 0.3971,
+   "base": 0.0873
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Marketing",
+   "p": 0.5423,
+   "base": 0.2619
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Sales and partnerships",
+   "p": 0.7254,
+   "base": 0.2619
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Compliance and legal",
+   "p": 0.4355,
+   "base": 0.246
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Operations and support",
+   "p": 0.6697,
+   "base": 0.246
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Finance",
+   "p": 0.5319,
+   "base": 0.1508
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "Trading and risk",
+   "p": 0.3532,
+   "base": 0.1508
+  },
+  {
+   "key": "whop",
+   "board": "ashby/whop",
+   "family": "People",
+   "p": 0.413,
+   "base": 0.1032
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Engineering",
+   "p": 0.1138,
+   "base": 0.3095
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Security",
+   "p": 0.1062,
+   "base": 0.1667
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Data and AI",
+   "p": 0.056,
+   "base": 0.1032
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Product",
+   "p": 0.0926,
+   "base": 0.2302
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Design",
+   "p": 0.0725,
+   "base": 0.0873
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Marketing",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Sales and partnerships",
+   "p": 0.1011,
+   "base": 0.2619
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Compliance and legal",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Operations and support",
+   "p": 0.0968,
+   "base": 0.246
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Finance",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "Trading and risk",
+   "p": 0.0705,
+   "base": 0.1508
+  },
+  {
+   "key": "zodl",
+   "board": "ashby/zodl",
+   "family": "People",
+   "p": 0.056,
+   "base": 0.1032
+  }
+ ]
+}

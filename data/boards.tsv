@@ -1,0 +1,41 @@
+key	board	verdict	seen	evidence
+catena	ashby/catena	match	Catena	catena.com links to this board. Postings describe agent banking.
+eisen	ashby/eisen	match	Eisen	witheisen.com links to this board.
+judgment-labs	ashby/judgmentlabs	match	Judgment Labs	judgmentlabs.ai links to this board. Postings say $32M raised, the amount in the source.
+karta	ashby/karta	match	Karta Inc.	Postings describe a venture-backed card for clients outside the US and mention crypto. No link found from a company site, so this is the weakest match here.
+kled-ai	ashby/kled-ai	match	Kled	kled.ai links to this board. Postings name an investor group from the same rounds.
+liquid	ashby/liquid	match	Liquid	liquid.trade links to this board. Postings describe a trading platform.
+oh	ashby/oh	match	Oh	Postings describe the same product as oh.xyz and $10M of venture funding.
+ornn	ashby/ornn	match	Ornn	Postings describe the same compute price indices and hedges as ornn.com.
+talos	ashby/talos-trading	match	Talos	The talos.com open roles page loads its list from Ashby, and these postings describe the same trading platform.
+vinyl-equity	ashby/vinylequity	match	Vinyl Equity	vinylequity.com links to this board.
+zodl	ashby/zodl	match	Zodl	zodl.com links to this board. Postings carry the full name Zcash Open Development Lab.
+dtcpay	greenhouse/dtcpay	match	dtcpay	Greenhouse lists the organisation as dtcpay. Postings describe a payment firm licensed by MAS.
+openfx	greenhouse/openfx	match	OpenFX	Greenhouse lists the organisation as OpenFX. Postings describe cross-border payments.
+spektr	greenhouse/spektr	match	spektr	spektr.com links to this board. Postings say $20M Series A, the amount in the source.
+startale	greenhouse/startale	match	Startale Group	Postings name SBI and Sony, the investors in the source.
+fun	lever/funxyz	match	Fun	fun.xyz links to this board.
+canopy	ashby/canopy	empty	Unknown	The board exists with no openings and no text, so its owner cannot be checked.
+nava	lever/nava	empty	Unknown	The board exists with no openings and no text, so its owner cannot be checked.
+tbd	greenhouse/tbd	empty	Unknown	The board exists with no openings and no text, so its owner cannot be checked.
+euclid-protocol	ashby/euclid	empty	Unknown	The board exists with no openings and no text, so its owner cannot be checked.
+aeon	lever/aeon	reject	Aeon, missile systems	A defence manufacturer hiring machinists.
+ark-labs	greenhouse/ark	reject	Ark Veterinary Hospital	A vet clinic. Ark Labs lists no openings on its own page.
+metal	ashby/metal	reject	Metal, private-market AI	Same name, different business. Nothing ties it to the round.
+mirage	ashby/mirage	reject	Mirage, AI video	A video company. Nothing ties it to the round.
+oh	greenhouse/ohio	reject	OH.io	An Ohio startup accelerator.
+onramp	ashby/onramp	reject	OnRamp, customer onboarding	Says $15M Series A. The source has $12.5M for the bitcoin custody firm.
+origin-lab	ashby/originhq	reject	Origin, endpoint security	A security firm backed by other investors.
+paragon	ashby/paragon	reject	Paragon, integrations	A sales role at an integrations platform.
+pharos	ashby/pharos	reject	Pharos, hospital safety	Hires physicians to review hospital data.
+range	ashby/range	reject	Range, wealth management	A financial planning firm. The funded company is at range.org.
+range	greenhouse/range	reject	Range Group, travel advisors	Hires cruise experts.
+ranger	lever/ranger	reject	Ranger, software testing	A testing tool. Nothing ties it to the round.
+saturn-credit	ashby/saturnlabs	reject	Saturn Labs, robotics	Builds robot training models in Bengaluru.
+sovra	ashby/sovra	reject	Sovra, government procurement	Sells software to governments.
+superpower	ashby/superpower	reject	Superpower, health tests	Hires nurses.
+superset	greenhouse/superset	reject	super{set}, startup studio	A venture studio in San Francisco.
+trace-finance	ashby/tracelabs	reject	Trace Labs, robotics data	Collects data for robots.
+trove	ashby/trovehq	reject	Trove, collectibles app	A profitable collectibles app in New York. Nothing ties it to the round.
+valinor	ashby/valinor	reject	Valinor, defence	Backed by General Catalyst and Founders Fund. The source names Castle Island Ventures.
+vanta	ashby/vanta	reject	Vanta, compliance software	The large compliance company, not a seed round.
