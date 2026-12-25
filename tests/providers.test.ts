@@ -36,6 +36,10 @@ describe('each kind of board', () => {
     const j = only('lever/x', ['Paris', 'Rome'].map((location, i) => ({ text: 'Designer', categories: { location }, createdAt: Date.UTC(2026, 11, 1 + i), hostedUrl: `https://l.test/${i}` })));
     assert.deepEqual([j.place, j.posted, j.url], ['Paris; Rome', '2026-12-02', 'https://l.test/1']);
   });
+  it('picks the same link whatever order the board answers in', () => {
+    const jobs = ['Rome', 'Paris', 'Oslo'].map((location, i) => ({ text: 'Designer', categories: { location }, createdAt: Date.UTC(2026, 11, 1), hostedUrl: `https://l.test/${i}` }));
+    assert.deepEqual(only('lever/x', jobs), only('lever/x', [...jobs].reverse()));
+  });
   it('drops pay that makes no sense and links that are not links', () => {
     const j = only('ashby/x', { jobs: [{ title: 'Trader', jobUrl: 'javascript:alert(1)', compensation: { summaryComponents: [{ compensationType: 'Salary', interval: '1 YEAR', currencyCode: 'USD', minValue: 100, maxValue: 200 }] } }] });
     assert.deepEqual([j.pay, j.url], [null, 'https://jobs.ashbyhq.com/x']);

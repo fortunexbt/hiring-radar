@@ -138,8 +138,9 @@ export function parseJobs(board: string, body: Raw): Job[] | null {
     const raw = provider.one(j, slug);
     const [title, place] = [text(raw.title), text(raw.place).slice(0, 120)];
     return { title, family: familyOf(title), place, posted: day(raw.posted), url: typeof raw.url === 'string' && /^https:\/\//.test(raw.url) ? raw.url : provider.page(slug), remote: Boolean(raw.remote) || REMOTE.test(`${title} ${place}`), pay: raw.pay ?? null };
-  }).filter((j) => j.title && !isOpenCall(j.title));
-  // The same opening listed once per city is one opening, in all of those cities.
+  }).filter((j) => j.title && !isOpenCall(j.title)).sort((a, b) => (a.url < b.url ? -1 : 1));
+  // The same opening listed once per city is one opening, in all of those cities. Boards return them in any order, so
+  // they were sorted first: a link that changed from hour to hour would look new to a feed reader.
   const once = new Map<string, Job>();
   for (const j of jobs) {
     const same = once.get(j.title.toLowerCase());
